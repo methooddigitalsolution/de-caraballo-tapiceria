@@ -343,6 +343,20 @@ dialog#lb button:hover{background:rgba(244,239,230,.12)}
   .rail{display:none}
   .steps li{opacity:1}
 }
+
+/* Mobile hero: lead with the message and keep the workshop image close. */
+@media(max-width: 600px){
+  .hero{padding:6.6rem 0 2.5rem}
+  .hero .wrap{gap:1.7rem}
+  .hero-copy{order:0}
+  .hero-art{order:1;padding:0;min-height:0}
+  .hero-art .plate{width:100%;aspect-ratio:16/10;border-radius:12px}
+  .hero h1{font-size:clamp(3.15rem,14vw,4.4rem);line-height:.94;margin-top:.8rem}
+  .hero .lede{font-size:1rem;line-height:1.55;margin-top:1rem;max-width:35ch}
+  .hero .cta{margin-top:1.25rem;gap:.65rem}
+  .hero .cta .btn{min-height:52px;flex:1 1 100%}
+  .hero .meta{margin-top:1.25rem;line-height:1.5}
+}
 </style>
 </head>
 <body>
